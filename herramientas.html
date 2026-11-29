@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herramientas IA — DirectorioIA España</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+  <header class="topbar"><div class="container topbar-inner"><a href="index.html" class="brand">🤖 DirectorioIA España</a><nav class="topbar-nav"><a href="index.html">Inicio</a><a href="herramientas.html" class="active">Herramientas</a><a href="comparar.html">Comparar</a><a href="prompts-espana.html">Prompts España</a><a href="enviar-ia.html">Enviar IA</a></nav></div></header>
+  <main class="container">
+    <div class="ad-slot">Espacio Publicitario (728x90)</div>
+    <div class="panel">
+      <h1>🔍 Explorador de Herramientas IA</h1>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin:12px 0;">
+        <select id="fCat" onchange="filterIA()"><option value="">Todas las categorías</option><option value="Texto">Texto</option><option value="Imagen">Imagen</option><option value="Código">Código</option></select>
+        <select id="fPrice" onchange="filterIA()"><option value="">Cualquier precio</option><option value="Gratis">Gratis / Freemium</option><option value="Pago">Pago</option></select>
+      </div>
+      <div id="iaGrid" class="grid"></div>
+    </div>
+  </main>
+  <footer class="site-footer">© 2026 DirectorioIA España · Código PRO: <strong>DIR2026</strong> (9,99 € en Ko-fi)</footer>
+  <script>
+    const TOOLS = [
+      { name: "ChatGPT", cat: "Texto", price: "Gratis", es: true, desc: "Asistente conversacional líder." },
+      { name: "Claude", cat: "Texto", price: "Gratis", es: true, desc: "Redacción y análisis avanzado." },
+      { name: "Midjourney", cat: "Imagen", price: "Pago", es: false, desc: "Generación de imágenes fotorrealistas." },
+      { name: "Cursor", cat: "Código", price: "Gratis", es: true, desc: "Editor de código con IA integrada." }
+    ];
+    function filterIA() {
+      const c = document.getElementById("fCat").value;
+      const p = document.getElementById("fPrice").value;
+      const list = TOOLS.filter(t => (!c || t.cat === c) && (!p || t.price === p));
+      document.getElementById("iaGrid").innerHTML = list.map(t => `<div class="panel" style="margin:0;"><h3>${t.name}</h3><p style="color:var(--muted); font-size:0.85rem;">${t.cat} · ${t.price} · ${t.es ? "🇪🇸 Español" : "🇬🇧 Inglés"}</p><p style="margin-top:8px;">${t.desc}</p></div>`).join("");
+    }
+    filterIA();
+  </script>
+</body>
+</html>
