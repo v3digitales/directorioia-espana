@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://directorio-ia-es.workers.dev/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://v3digitales.github.io/directorioia-espana/comparar.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://v3digitales.github.io/directorioia-espana/enviar-ia.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://v3digitales.github.io/directorioia-espana/herramientas.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://v3digitales.github.io/directorioia-espana/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://v3digitales.github.io/directorioia-espana/prompts-espana.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
